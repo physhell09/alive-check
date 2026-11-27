@@ -1,5 +1,5 @@
 # alive_check.sh
-
+![alive_check.sh in action](img/terminal_output.png)
 Лёгкий bash-инструмент для массовой проверки живых веб-хостов.
 Аналог `httprobe` и `httpx` на чистом bash — без Go, Python и зависимостей.
 
